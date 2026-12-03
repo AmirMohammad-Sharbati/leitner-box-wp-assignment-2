@@ -10,3 +10,7 @@ logs/
 .env
 .env.local
 .env.*.local
+
+# Local course references
+/assignment-en.txt
+/تمرین دوم-1.pdf

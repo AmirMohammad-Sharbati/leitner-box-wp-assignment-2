@@ -1,6 +1,6 @@
 # Leitner Box
 
-A browser-based flashcard app for Sharif University's Web Programming course. It uses React and TypeScript and stores decks, cards, review progress, and settings in the browser. See [PRD.md](PRD.md) for acceptance criteria and [assignment-en.txt](assignment-en.txt) for the assignment and grading checklist.
+A browser-based flashcard app for Sharif University's Web Programming course. It uses React and TypeScript and stores decks, cards, review progress, and settings in the browser. See [PRD.md](PRD.md) for acceptance criteria.
 
 ## Local development
 
