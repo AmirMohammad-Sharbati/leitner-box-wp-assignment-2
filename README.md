@@ -13,8 +13,13 @@ pnpm typecheck
 pnpm build
 ```
 
-Open the URL printed by `pnpm dev` to see the starter page. Run
+Open the URL printed by `pnpm dev` to manage decks. Run
 `pnpm preview` after building to serve the production output locally.
+
+On **Decks**, enter a name to create a deck, select its name to open it, or use
+**Edit** and **Delete** to manage it. Names must be unique regardless of
+capitalization. Deck changes are kept while navigating within the app and
+reset on reload until local storage is implemented.
 
 ## Implementation plan
 
