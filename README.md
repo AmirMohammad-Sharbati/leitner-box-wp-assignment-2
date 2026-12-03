@@ -4,7 +4,7 @@ A browser-based flashcard app for Sharif University's Web Programming course. It
 
 ## Local development
 
-The app setup is the next implementation milestone. These commands apply once the React project is scaffolded.
+Use Node.js 20.19 or later on Node 20, or Node.js 22.12 or later, and pnpm 10.34.9.
 
 ```sh
 pnpm install
@@ -12,6 +12,9 @@ pnpm dev
 pnpm typecheck
 pnpm build
 ```
+
+Open the URL printed by `pnpm dev` to see the starter page. Run
+`pnpm preview` after building to serve the production output locally.
 
 ## Implementation plan
 
